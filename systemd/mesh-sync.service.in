@@ -1,0 +1,9 @@
+[Unit]
+Description=SOLFUNMEME Mesh Log Sync (Rust)
+After=network.target solfunmeme-service.service
+
+[Service]
+Type=oneshot
+ExecStart=PLACEHOLDER
+Environment=RUST_LOG=info
+TimeoutStartSec=30
